@@ -1,12 +1,14 @@
 # Daniel Mohamad | Developer Portfolio
 
-A static portfolio for Daniel Ridzwan Bin Mohamad, a Brunei-based full-stack software and AI application developer. It presents practical applications, the engineering decisions behind them, and direct routes to project evidence, a resume and contact details.
+A static portfolio for Daniel Ridzwan Bin Mohamad, a Brunei-based independent full-stack and AI application developer with nearly five years of prior oil and gas project delivery experience. It presents practical applications, the engineering decisions behind them, and direct routes to project evidence, a resume and contact details.
 
 [Live portfolio](https://dannyridz.github.io/daniel.mohamad/)
 
 The live portfolio is published through GitHub Pages from the `main` branch.
 
 ## Preview
+
+The layout previews below capture the October 2026 design. The live page was refreshed in December 2026 with revised project order and positioning.
 
 ![Desktop portfolio introduction and selected project index](assets/images/portfolio-preview.png)
 
@@ -29,8 +31,8 @@ The live portfolio is published through GitHub Pages from the `main` branch.
 ## Features
 
 - Clear software development and AI application positioning, with project, contact and resume actions.
+- RidzTalk leads the selected projects: Android live on Google Play, iOS in TestFlight beta, with updated audio, subscription and backend engineering notes and a public technical case study. The production source remains private.
 - Cartograph showcase with a real dependency-map screenshot, architecture notes, public source and a recorded walkthrough.
-- RidzTalk showcase with a Google Play preview, audio engineering notes and a public technical case study with an isolated code sample. The production source remains private.
 - Crop Health Assistant overview with team contribution, deployment and screening limitations.
 - Categorized skills grounded in project source and documentation.
 - Responsive layouts, always visible navigation, semantic landmarks, a keyboard skip link, visible focus, native disclosures and reduced motion support.
@@ -109,9 +111,9 @@ For future updates, keep local links relative, update screenshot and social asse
 ## Content and image provenance
 
 - [Cartograph](https://github.com/DannyRidz/Cartograph): dependency map copied from the project's public showcase at commit `c96ec55512f980cea461e3edbefb6d058390424c`. It is an actual capture using saved parser output; there is no public live Cartograph service.
-- [RidzTalk](https://play.google.com/store/apps/details?id=com.polytalk.app): optimized derivative of the existing Google Play promotional screenshot. The [public showcase](https://github.com/DannyRidz/RidzTalk-showcase) describes inspected implementation; the published store binary may differ.
+- [RidzTalk](https://play.google.com/store/apps/details?id=com.polytalk.app): optimized derivative of an October 2026 Google Play promotional screenshot retained for its higher resolution; the current listing provides the latest promotional artwork. The [public showcase](https://github.com/DannyRidz/RidzTalk-showcase) describes inspected implementation; the published store binary may differ.
 - [Crop Health Assistant](https://github.com/DannyRidz/Crop-Health-Assistant): Daniel is credited with app development in team J2D. Screening results are tentative and broader agricultural validation remains pending.
-- The resume's first two pages now match the portfolio, while page three retains the original recommendation letter unchanged. See [resume revision and checks](docs/resume-update.md). Portfolio previews and the typographic monogram were created for this redesign.
+- The resume and its recommendation letter were not changed during the December 2026 portfolio refresh; the PDF reflects the October 2026 revision. See [resume revision and checks](docs/resume-update.md). Portfolio previews and the typographic monogram were created for this redesign.
 
 [Research and claim evidence](docs/research.md) records the implementation sources and boundaries. No performance, revenue, user impact or model accuracy figures have been invented.
 
