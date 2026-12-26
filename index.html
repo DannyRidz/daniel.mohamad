@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Daniel Mohamad, a Brunei-based full-stack software and AI application developer. Explore Cartograph, RidzTalk, and the engineering behind practical applications."
+      content="Daniel Mohamad, a Brunei-based independent full-stack and AI application developer with nearly five years of prior engineering project delivery experience. Explore RidzTalk and Cartograph."
     />
     <meta name="theme-color" content="#ffffff" />
     <meta name="color-scheme" content="light dark" />
@@ -20,7 +20,7 @@
     />
     <meta
       property="og:description"
-      content="Practical web applications, AI integrations, and mobile software. Explore selected projects and the engineering decisions behind them."
+      content="Independent full-stack and AI application development, informed by nearly five years of engineering project delivery. Explore mobile and web projects."
     />
     <meta
       property="og:url"
@@ -43,7 +43,7 @@
     />
     <meta
       name="twitter:description"
-      content="Selected work in web applications, AI integration, and mobile development."
+      content="Independent full-stack and AI application development, with a background in engineering project delivery."
     />
     <meta
       name="twitter:image"
@@ -113,9 +113,9 @@
             Application Developer
           </p>
           <p class="hero-description">
-            I'm Daniel. I build web applications and AI-powered tools, from
-            mapping unfamiliar codebases to helping people speak across
-            languages.
+            I'm Daniel. I build full-stack applications and AI-powered mobile
+            tools, drawing on nearly five years of prior engineering project
+            delivery experience in oil and gas.
           </p>
           <div class="actions">
             <a class="button button-primary" href="#projects"
@@ -133,19 +133,19 @@
         </div>
         <aside class="work-index" aria-label="Selected project index">
           <p class="small-label">A look at what I build</p>
-          <a href="#cartograph"
-            ><span class="index-number">01</span
-            ><span
-              ><strong>Cartograph</strong
-              ><small>Code exploration &amp; grounded AI</small></span
-            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
-              <path d="M6 18 18 6M6 6h12v12" /></svg
-          ></a>
           <a href="#ridztalk"
-            ><span class="index-number">02</span
+            ><span class="index-number">01</span
             ><span
               ><strong>RidzTalk</strong
               ><small>Voice translation &amp; mobile delivery</small></span
+            ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M6 18 18 6M6 6h12v12" /></svg
+          ></a>
+          <a href="#cartograph"
+            ><span class="index-number">02</span
+            ><span
+              ><strong>Cartograph</strong
+              ><small>Code exploration &amp; grounded AI</small></span
             ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
               <path d="M6 18 18 6M6 6h12v12" /></svg
           ></a>
@@ -178,6 +178,115 @@
             engineering.
           </p>
         </div>
+        <article class="project" id="ridztalk" aria-labelledby="ridztalk-title">
+          <div class="project-copy">
+            <p class="project-category">Mobile application · Voice AI</p>
+            <h3 id="ridztalk-title">RidzTalk</h3>
+            <p class="project-lead">Two languages. One spoken conversation.</p>
+            <p>
+              I build and maintain RidzTalk, an AI-powered bilingual voice
+              interpreter for travel, work, and everyday conversations. It
+              combines live transcription, two-way translation, and spoken
+              playback. The Android app is live on Google Play; iOS is in
+              TestFlight beta testing.
+            </p>
+            <ul class="contributions">
+              <li>
+                Integrated OpenAI Realtime audio over WebRTC, with transcript
+                and translation event handling.
+              </li>
+              <li>
+                Used Supabase authentication and Edge Functions for server-side
+                AI calls and session credentials.
+              </li>
+              <li>
+                Delivered the Android app with Capacitor, integrated RevenueCat
+                subscriptions and usage allowances, and prepared iOS beta builds.
+              </li>
+            </ul>
+            <ul class="tags">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>WebRTC</li>
+              <li>OpenAI Realtime</li>
+              <li>Supabase</li>
+              <li>Capacitor</li>
+              <li>RevenueCat</li>
+            </ul>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://play.google.com/store/apps/details?id=com.polytalk.app"
+                >View on Google Play
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M6 18 18 6M6 6h12v12" /></svg
+              ></a>
+              <a
+                class="text-link"
+                href="https://github.com/DannyRidz/RidzTalk-showcase"
+                >Case study &amp; code sample
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M6 18 18 6M6 6h12v12" /></svg
+              ></a>
+              <span class="source-status">Private application source</span>
+            </div>
+          </div>
+          <figure class="project-visual voice-visual">
+            <div class="preview-label">
+              <span>RidzTalk</span><span>Android application</span>
+            </div>
+            <img
+              src="assets/images/ridztalk-preview.jpg"
+              alt="RidzTalk Google Play preview showing the microphone, voice selection, and English and Japanese language controls."
+              width="506"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              October 2026 Google Play promotional preview; see the store listing
+              for current screenshots.<br />Android is live; iOS is in TestFlight
+              beta, not publicly released.
+            </figcaption>
+          </figure>
+          <details class="engineering-notes">
+            <summary>
+              Engineering notes
+              <span>Audio, backend &amp; mobile delivery</span>
+            </summary>
+            <div class="notes-grid">
+              <div>
+                <h4>Preserve speech order</h4>
+                <p>
+                  The October 2026 case study documents how out-of-order final
+                  transcripts are handled. An isolated translation queue reserves
+                  speech turns and carries source identity into translation
+                  requests. A public code sample makes the approach inspectable;
+                  it is not a claim about the current store binary.
+                </p>
+              </div>
+              <div>
+                <h4>Keep provider credentials on the server</h4>
+                <p>
+                  Supabase Edge Functions issue short-lived Realtime credentials
+                  after usage checks instead of exposing the main provider API
+                  key to the client. In December 2026, I also tightened
+                  database access for the subscription catalogue and verified
+                  expected read permissions while preserving backend access.
+                </p>
+              </div>
+              <div>
+                <h4>Account for platform differences</h4>
+                <p>
+                  A shared React interface runs inside Capacitor native projects.
+                  RevenueCat integrates platform billing, while usage handling
+                  supports free and paid allowances and upgrade prompts. Android
+                  is publicly listed; iOS remains a TestFlight beta.
+                </p>
+              </div>
+            </div>
+          </details>
+        </article>
         <article
           class="project"
           id="cartograph"
@@ -301,111 +410,6 @@
             </div>
           </details>
         </article>
-        <article class="project" id="ridztalk" aria-labelledby="ridztalk-title">
-          <div class="project-copy">
-            <p class="project-category">Mobile application · Voice AI</p>
-            <h3 id="ridztalk-title">RidzTalk</h3>
-            <p class="project-lead">Two languages. One spoken conversation.</p>
-            <p>
-              I built a two-way voice translator for people who need to
-              understand each other without typing back and forth. It brings
-              speech transcription, translation, and voice playback into a
-              mobile conversation interface.
-            </p>
-            <ul class="contributions">
-              <li>
-                Integrated OpenAI Realtime audio over WebRTC, with transcript
-                and translation event handling.
-              </li>
-              <li>
-                Used Supabase authentication and Edge Functions for server-side
-                AI calls and session credentials.
-              </li>
-              <li>
-                Packaged the React app with Capacitor for Android and iOS, with
-                subscriptions and usage handling.
-              </li>
-            </ul>
-            <ul class="tags">
-              <li>React</li>
-              <li>TypeScript</li>
-              <li>WebRTC</li>
-              <li>OpenAI Realtime</li>
-              <li>Supabase</li>
-              <li>Capacitor</li>
-            </ul>
-            <div class="project-links">
-              <a
-                class="text-link"
-                href="https://play.google.com/store/apps/details?id=com.polytalk.app"
-                >View on Google Play
-                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
-                  <path d="M6 18 18 6M6 6h12v12" /></svg
-              ></a>
-              <a
-                class="text-link"
-                href="https://github.com/DannyRidz/RidzTalk-showcase"
-                >Case study &amp; code sample
-                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
-                  <path d="M6 18 18 6M6 6h12v12" /></svg
-              ></a>
-              <span class="source-status">Private application source</span>
-            </div>
-          </div>
-          <figure class="project-visual voice-visual">
-            <div class="preview-label">
-              <span>RidzTalk</span><span>Android application</span>
-            </div>
-            <img
-              src="assets/images/ridztalk-preview.jpg"
-              alt="RidzTalk Google Play preview showing the microphone, voice selection, and English and Japanese language controls."
-              width="506"
-              height="900"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption>
-              App preview from the Google Play listing.<br />Published on
-              Android; an iOS project is included in the source.
-            </figcaption>
-          </figure>
-          <details class="engineering-notes">
-            <summary>
-              Engineering notes
-              <span>Audio, backend &amp; mobile delivery</span>
-            </summary>
-            <div class="notes-grid">
-              <div>
-                <h4>Preserve speech order</h4>
-                <p>
-                  Final transcripts can finish out of order. The translation
-                  queue reserves each speech turn's position, fills it when the
-                  transcript arrives, and carries the source identity into the
-                  translation request. A public code sample makes this behavior
-                  inspectable.
-                </p>
-              </div>
-              <div>
-                <h4>Keep provider credentials on the server</h4>
-                <p>
-                  Supabase Edge Functions issue short-lived Realtime credentials
-                  after usage checks. The client uses those credentials for the
-                  audio session rather than receiving the main provider API key.
-                </p>
-              </div>
-              <div>
-                <h4>Account for platform differences</h4>
-                <p>
-                  A shared React interface runs inside Capacitor native
-                  projects. Audio permissions, playback, RevenueCat
-                  subscriptions and usage logic have separate implementation and
-                  test coverage. Android is publicly listed; no public iOS
-                  release is claimed.
-                </p>
-              </div>
-            </div>
-          </details>
-        </article>
         <article
           class="additional-project"
           id="more-work"
@@ -467,26 +471,26 @@
         </div>
         <div class="about-copy">
           <p class="large-copy">
-            I'm Daniel Ridzwan Bin Mohamad, a software developer based in
-            Brunei.
+            I'm Daniel Ridzwan Bin Mohamad, an independent full-stack and AI
+            application developer based in Brunei.
           </p>
           <p>
-            Before software, I worked in engineering project coordination and
-            delivery in the oil and gas industry. That experience shaped how I
-            approach problems: understand the constraints, troubleshoot
-            carefully, document decisions, and work with others to get things
-            delivered.
+            Before moving into software, I spent nearly five years in oil and
+            gas project coordination and engineering delivery at NuQuest and
+            Wood. Coordinating contractors, materials, schedules, and technical
+            documentation shaped how I manage risk, troubleshoot, and deliver
+            practical solutions.
           </p>
           <p>
-            I completed The Odin Project JavaScript curriculum and continued
-            building full-stack and AI-powered applications. My projects span
-            interfaces, backend services, databases, authentication, and mobile
-            delivery.
+            After completing The Odin Project JavaScript curriculum, I began
+            developing software independently in 2025. My projects span user
+            interfaces, backend services, databases, authentication, AI
+            integrations, and mobile product delivery.
           </p>
           <p>
-            I'm pursuing software engineering and AI engineering opportunities
-            where I can contribute to useful products and keep developing my
-            craft.
+            I'm interested in software and AI application engineering roles,
+            including opportunities where my technical project delivery
+            background can complement hands-on development.
           </p>
           <a class="text-link" href="assets/documents/daniel-mohamad-cv.pdf?v=3"
             >View my resume <span class="file-type">PDF</span></a
@@ -559,9 +563,9 @@
               Let's talk about your team or your next project.
             </p>
             <p>
-              I'm interested in software engineering and AI engineering roles. I
-              also take on freelance web applications and AI integrations for
-              businesses.
+              I'm interested in full-stack development, AI application engineering,
+              and technical delivery roles. I also take on freelance web
+              applications and AI integrations for businesses.
             </p>
             <a class="email-link" href="mailto:daniel.ridzwan.mohamad@gmail.com"
               >daniel.ridzwan.mohamad@gmail.com
